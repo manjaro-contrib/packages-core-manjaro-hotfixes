@@ -2,7 +2,7 @@
 
 pkgname=manjaro-hotfixes
 pkgver=2018.08
-pkgrel=3
+pkgrel=5
 pkgdesc="Manjaro Linux Hotfixes"
 arch=("any")
 url="https://manjaro.org/"
@@ -14,7 +14,8 @@ sha256sums=('176be346a79d04e3ac19d786303d806b7606adbbfaf55b54b04b616a6f7a4c56'
 
 package() {
     # Copy files
-    mkdir -p ${pkgdir}/etc/{polkit-1/rules.d,dbus-1/system.d}
+    install -d -o root -g 102 -m 0750 "${pkgdir}"/etc/polkit-1/rules.d/
+    install -d -m 0755 "${pkgdir}"/etc/dbus-1/system.d
     install -m644 ${srcdir}/99-manjaro.rules ${pkgdir}/etc/polkit-1/rules.d/
     install -m644 ${srcdir}/org.freedesktop.NetworkManager.Manjaro.conf ${pkgdir}/etc/dbus-1/system.d/
 }
