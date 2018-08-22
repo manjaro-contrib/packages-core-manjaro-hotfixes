@@ -2,14 +2,14 @@
 
 pkgname=manjaro-hotfixes
 pkgver=2018.08
-pkgrel=2
+pkgrel=3
 pkgdesc="Manjaro Linux Hotfixes"
 arch=("any")
 url="https://manjaro.org/"
 license=('GPL2')
 depends=('systemd' 'dbus')
 source=('99-manjaro.rules' 'org.freedesktop.NetworkManager.Manjaro.conf')
-sha256sums=('e2e0b74ea78025d93b83801a05658ae8deab1fb013ff2862f0e02748d0cb61af'
+sha256sums=('176be346a79d04e3ac19d786303d806b7606adbbfaf55b54b04b616a6f7a4c56'
             'd3bda2f77205742445580c6dab2490744a4b779daef149c9ac15726cdf211e11')
 
 package() {
