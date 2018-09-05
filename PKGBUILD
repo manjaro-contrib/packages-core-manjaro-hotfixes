@@ -2,7 +2,7 @@
 
 pkgname=manjaro-hotfixes
 pkgver=2018.08
-pkgrel=5
+pkgrel=6
 pkgdesc="Manjaro Linux Hotfixes"
 arch=("any")
 url="https://manjaro.org/"
