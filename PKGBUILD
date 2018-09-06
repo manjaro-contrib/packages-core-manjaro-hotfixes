@@ -9,7 +9,7 @@ url="https://manjaro.org/"
 license=('GPL2')
 depends=('systemd' 'dbus')
 source=('99-manjaro.rules' 'org.freedesktop.NetworkManager.Manjaro.conf')
-sha256sums=('176be346a79d04e3ac19d786303d806b7606adbbfaf55b54b04b616a6f7a4c56'
+sha256sums=('729c5a8f858e14bc570747e2ce91a2fc4e757a63d9fc9c039728badc6ed41216'
             'd3bda2f77205742445580c6dab2490744a4b779daef149c9ac15726cdf211e11')
 
 package() {
